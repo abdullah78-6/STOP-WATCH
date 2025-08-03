@@ -1,0 +1,56 @@
+ body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    
+        .watch {
+            background-color: white;
+            padding: 2rem 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+    
+        .watch h1 {
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+            color: #333;
+        }
+    
+        .watch .get {
+            margin-top: 1rem;
+            font-size: 1.5rem;
+            color: #555;
+        }
+    
+        .watch button {
+            margin: 0.3rem;
+            padding: 0.7rem 1.5rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: white;
+        }
+    
+        #one { background-color: #28a745; } /* green */
+        #two { background-color: #ffc107; } /* yellow */
+        #three { background-color: #dc3545; } /* red */
+        #four { background-color: #17a2b8; } /* blue */
+        #five { background-color: #6c757d; } /* gray */
+    
+        .watch button:hover {
+            opacity: 0.85;
+            transform: translateY(-2px);
+        }
+    
+         .watch button:active {
+            transform: scale(0.95);
+        }
